@@ -45,7 +45,15 @@ public class CookieController {
     @GetMapping("/cookie3")
     public String cookie3() {
         //같은이름의 쿠키를 생성. 유지시간을 0초로. 보낸다.
-
+        //생성
+        Cookie a = new Cookie("name", "");
+        Cookie b = new Cookie("age", "");
+        //수명
+        a.setMaxAge(0);
+        b.setMaxAge(0);
+        //보내기
+        res.addCookie(a);
+        res.addCookie(b);
         return "redirect:/";
     }
 
