@@ -8,6 +8,9 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
+/**
+ * HTTP요청과 응답, Parameter 테스트
+ */
 @Slf4j
 @Controller
 @RequestMapping("/param")
@@ -18,7 +21,15 @@ public class ParamController {
     public String test1() {
         return "paramView/test1";
     }
-    //클라이언트로부터 전달된 값 받아서 처리
+
+    /**
+     * 클라이언트로부터 전달된 값 받아서 처리
+     * @param id  가입폼으로부터 전달된 회원 아이디
+     * @param password 비밀번호
+     * @param name  회원이름
+     * @param phone 전화번호
+     * @return 이동할 경로
+     */
     @GetMapping("/input1")
     public String input1(
             @RequestParam(name="id", defaultValue = "") String id,

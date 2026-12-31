@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Thymeleaf 1</title>
+</head>
+<body>
+    <h1>[Thymeleaf 문법 1 ]</h1>
+    <h4>* 값 출력</h4>
+    <p>인라인 출력</p>
+    [[${str}]]
+    <p>th:text 사용</p>
+    <p th:text="${str}">이곳에 내용출력</p>
+    <p>th:utext 사용</p>
+    <p th:utext="${str}">이곳에 내용출력</p>
+
+    <p>연산자</p>
+    <p th:text="${number}"></p>
+    <p th:text="${number + 1}"></p>
+    <p th:text="${number > 100}"></p>
+    <p th:text="${number % 2 == 0 ? '짝수' : '홀수'}"></p>
+    <p th:text="${n}"></p>
+
+    <p>주석</p>
+    <!-- HTML 주석 -->
+    <!--/* 타임리프 주석 */-->
+
+    <p>객체 출력</p>
+    <!-- 객체의 toString()이 실행됨 -->
+    <p th:text="${person}"></p>
+    <table border="1">
+        <tr>
+            <td>이름</td>
+            <!-- 객체의 getName()이 실행됨 -->
+            <td th:text="${person.name}">홍길동</td>
+        </tr>
+        <tr>
+            <td>전화번호</td>
+            <td th:text="${person.phone}">000-0000-0000</td>
+        </tr>
+    </table>
+
+    <ul th:object="${person}"><!-- 객체의 이름을 한번만 언급 -->
+        <li th:text="*{id}"></li><!-- 위 객체의 속성이름만 사용 -->
+        <li th:text="*{name}"></li>
+        <li th:text="*{phone}"></li>
+    </ul>
+
+    <p>태그 출력</p>
+    <p th:text="${tag}"></p>
+    <p th:utext="${tag}"></p>
+
+    <p>문자열 사용</p>
+    <p th:text="${str}"></p>
+    <p th:text="${str + 'abcd'}"></p>
+    <p th:text="|${str}abcd|"></p>
+    <p th:text="${str == '문자열'}"></p>
+    <p th:text="${str.equals('문자열')}"></p>
+
+</body>
+</html>

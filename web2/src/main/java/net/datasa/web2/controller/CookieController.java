@@ -43,7 +43,7 @@ public class CookieController {
 
     //쿠키 삭제
     @GetMapping("/cookie3")
-    public String cookie3() {
+    public String cookie3(HttpServletResponse res) {
         //같은이름의 쿠키를 생성. 유지시간을 0초로. 보낸다.
         //생성
         Cookie a = new Cookie("name", "");
