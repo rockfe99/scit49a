@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>web2</title>
+</head>
+<body>
+    <p><span th:text="${session.loginId}"></span>환영합니다.</p>
+
+    <h1>[web2 예제]</h1>
+    <h4>* Lombok 테스트</h4>
+    <p><a href="lombok">lombok 테스트</a></p>
+    <p><a href="logger">logger 테스트</a></p>
+
+    <h4>* Parameter 테스트</h4>
+    <p><a href="param/test1">GET 요청</a></p>
+    <p><a href="param/model">Model 객체 사용</a></p>
+
+    Session 콘트롤러를 만들고 다음 요청을 처리하는 메소드들 정의
+    html파일은 templates/ssView/ 폴더 아래에 2개 생성 (login, test)
+    <h4>* Session 테스트</h4>
+    <p><a href="ss/login">로그인</a></p>
+    <p><a href="ss/logout">로그아웃</a></p>
+    <p><a href="ss/test">로그인 안하면 못들어가는 페이지</a></p>
+
+    <h4>* Cookie 테스트</h4>
+    <p><a href="ck/cookie1">쿠키 저장</a></p>
+    <p><a href="ck/cookie2">쿠키 읽기</a></p>
+    <p><a href="ck/cookie3">쿠키 삭제</a></p>
+
+    <p><a href=""></a></p>
+    <p><a href=""></a></p>
+
+</body>
+</html>
